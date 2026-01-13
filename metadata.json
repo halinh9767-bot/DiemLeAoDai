@@ -1,0 +1,7 @@
+{
+  "name": "Diễm Lệ Áo Dài - Luxury Fashion Branding",
+  "description": "A sophisticated, high-end single-page application for a luxury Vietnamese Ao Dai brand, featuring minimalist design, cultural storytelling, and a responsive UI built with React and Tailwind CSS.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diễm Lệ Áo Dài | Hồn Việt Trong Từng Tà Áo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --velvet: #720917;
+            --gold: #C5A059;
+            --paper: #FFFBFA;
+        }
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--paper);
+            color: #1a1a1a;
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+        .serif {
+            font-family: 'Playfair Display', serif;
+        }
+        .bg-velvet { background-color: var(--velvet); }
+        .text-velvet { color: var(--velvet); }
+        .text-gold { color: var(--gold); }
+        .bg-gold { background-color: var(--gold); }
+        .border-gold { border-color: var(--gold); }
+        
+        /* Custom Smooth Scroll & Layout Refinement */
+        html { 
+            scroll-behavior: smooth; 
+            scroll-padding-top: 80px; /* Nhất quán với chiều cao Navbar khi scroll */
+        }
+
+        /* Luxury Reveal System */
+        .reveal-item {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 1.2s cubic-bezier(0.2, 1, 0.3, 1);
+        }
+        .reveal-item.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Gold Line Animation */
+        .gold-line {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--gold), transparent);
+            width: 0;
+            transition: width 1.5s cubic-bezier(0.2, 1, 0.3, 1);
+        }
+        .reveal-item.active .gold-line {
+            width: 100%;
+        }
+        
+        /* Typography Polish */
+        .tracking-ultra { letter-spacing: 0.5em; }
+        .leading-extra { line-height: 1.8; }
+
+        /* Custom Gold Gradient for Buttons */
+        .gold-gradient {
+            background: linear-gradient(45deg, #C5A059, #E4C58E, #C5A059);
+            background-size: 200% 200%;
+            animation: shine 5s linear infinite;
+        }
+        @keyframes shine {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body>
+    <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
